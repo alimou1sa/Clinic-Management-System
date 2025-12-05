@@ -1,0 +1,664 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\TOPTECH\\AppData\\Local\\Temp\\.vsdbgsrc\\0ff124eb23e46d219f5c1132e0129e27e73dbacc20486ed220357779547eea26\\Delegate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\ctrlpersoncardwithfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|solutionrelative:ctrlpersoncardwithfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\frmaddupdatepersons.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|solutionrelative:frmaddupdatepersons.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\frmaddupdatedoctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|solutionrelative:frmaddupdatedoctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\ctrlpersoncardwithfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|solutionrelative:ctrlpersoncardwithfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\ctrlpersoncard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|solutionrelative:ctrlpersoncard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\clsvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|solutionrelative:clsvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\frmaddupdatedoctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|solutionrelative:frmaddupdatedoctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99141A15-FE88-459D-A27F-0BC71AE11986}|..\\BuisnessLayer\\BuisnessLayer.csproj|c:\\users\\toptech\\source\\c#\\clinic_project\\buisnesslayer\\clsdoctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\frmaddupdatepersons.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|solutionrelative:frmaddupdatepersons.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\frmaddupdatepersons.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|solutionrelative:frmaddupdatepersons.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\clsglobal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|solutionrelative:clsglobal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\ctrlpersoncard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|solutionrelative:ctrlpersoncard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\util.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|solutionrelative:util.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\frmmanagedoctors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|solutionrelative:frmmanagedoctors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99141A15-FE88-459D-A27F-0BC71AE11986}|..\\BuisnessLayer\\BuisnessLayer.csproj|c:\\users\\toptech\\source\\c#\\clinic_project\\buisnesslayer\\clspeople.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\ctrlpersoncard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|solutionrelative:ctrlpersoncard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99141A15-FE88-459D-A27F-0BC71AE11986}|..\\BuisnessLayer\\BuisnessLayer.csproj|c:\\users\\toptech\\source\\c#\\clinic_project\\buisnesslayer\\clscountries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26BBF559-1877-40C3-ADA0-4B6BB2EA1A70}|..\\DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\toptech\\source\\c#\\clinic_project\\dataaccesslayer\\clscountriesdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26BBF559-1877-40C3-ADA0-4B6BB2EA1A70}|..\\DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\toptech\\source\\c#\\clinic_project\\dataaccesslayer\\clspeopledata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\frmmanagedoctors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|solutionrelative:frmmanagedoctors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26BBF559-1877-40C3-ADA0-4B6BB2EA1A70}|..\\DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\toptech\\source\\c#\\clinic_project\\dataaccesslayer\\clsdoctordata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\TOPTECH\\AppData\\Local\\Temp\\.vsdbgsrc\\65bd1bd31fd9f24f68c71095e72124e363104503b5c83e9599252f471973f92e\\NameNode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26BBF559-1877-40C3-ADA0-4B6BB2EA1A70}|..\\DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\toptech\\source\\c#\\clinic_project\\dataaccesslayer\\clsdataaccesssetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|solutionrelative:main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A27578C0-423B-46AC-9C71-91171623C878}|Clinice Managment System.csproj|solutionrelative:main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99141A15-FE88-459D-A27F-0BC71AE11986}|..\\BuisnessLayer\\BuisnessLayer.csproj|c:\\users\\toptech\\source\\c#\\clinic_project\\buisnesslayer\\clsusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26BBF559-1877-40C3-ADA0-4B6BB2EA1A70}|..\\DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\toptech\\source\\c#\\clinic_project\\dataaccesslayer\\clsusersdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26BBF559-1877-40C3-ADA0-4B6BB2EA1A70}|..\\DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\toptech\\source\\c#\\clinic_project\\dataaccesslayer\\clsprescriptionsdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26BBF559-1877-40C3-ADA0-4B6BB2EA1A70}|..\\DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\toptech\\source\\c#\\clinic_project\\dataaccesslayer\\clspaymentdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26BBF559-1877-40C3-ADA0-4B6BB2EA1A70}|..\\DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\toptech\\source\\c#\\clinic_project\\dataaccesslayer\\clspatientdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26BBF559-1877-40C3-ADA0-4B6BB2EA1A70}|..\\DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\toptech\\source\\c#\\clinic_project\\dataaccesslayer\\clsmedicalrecorddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26BBF559-1877-40C3-ADA0-4B6BB2EA1A70}|..\\DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\toptech\\source\\c#\\clinic_project\\dataaccesslayer\\clserroreventlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26BBF559-1877-40C3-ADA0-4B6BB2EA1A70}|..\\DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\toptech\\source\\c#\\clinic_project\\dataaccesslayer\\clsappointmentstatusdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26BBF559-1877-40C3-ADA0-4B6BB2EA1A70}|..\\DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\toptech\\source\\c#\\clinic_project\\dataaccesslayer\\clsappointmentdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99141A15-FE88-459D-A27F-0BC71AE11986}|..\\BuisnessLayer\\BuisnessLayer.csproj|c:\\users\\toptech\\source\\c#\\clinic_project\\buisnesslayer\\clsprescriptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99141A15-FE88-459D-A27F-0BC71AE11986}|..\\BuisnessLayer\\BuisnessLayer.csproj|c:\\users\\toptech\\source\\c#\\clinic_project\\buisnesslayer\\clspayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99141A15-FE88-459D-A27F-0BC71AE11986}|..\\BuisnessLayer\\BuisnessLayer.csproj|c:\\users\\toptech\\source\\c#\\clinic_project\\buisnesslayer\\clspatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99141A15-FE88-459D-A27F-0BC71AE11986}|..\\BuisnessLayer\\BuisnessLayer.csproj|c:\\users\\toptech\\source\\c#\\clinic_project\\buisnesslayer\\clsmedicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99141A15-FE88-459D-A27F-0BC71AE11986}|..\\BuisnessLayer\\BuisnessLayer.csproj|c:\\users\\toptech\\source\\c#\\clinic_project\\buisnesslayer\\clsappointmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99141A15-FE88-459D-A27F-0BC71AE11986}|..\\BuisnessLayer\\BuisnessLayer.csproj|c:\\users\\toptech\\source\\c#\\clinic_project\\buisnesslayer\\clsappointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmAddUpdateDoctor.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\frmAddUpdateDoctor.cs",
+              "RelativeDocumentMoniker": "frmAddUpdateDoctor.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\frmAddUpdateDoctor.cs [Design]",
+              "RelativeToolTip": "frmAddUpdateDoctor.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T12:03:07.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ctrlPersonCard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\ctrlPersonCard.cs",
+              "RelativeDocumentMoniker": "ctrlPersonCard.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\ctrlPersonCard.cs [Design]",
+              "RelativeToolTip": "ctrlPersonCard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:17:43.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmAddUpdatePersons.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\frmAddUpdatePersons.cs",
+              "RelativeDocumentMoniker": "frmAddUpdatePersons.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\frmAddUpdatePersons.cs [Design]",
+              "RelativeToolTip": "frmAddUpdatePersons.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:22:43.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ctrlPersonCardWithFilter.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\ctrlPersonCardWithFilter.cs",
+              "RelativeDocumentMoniker": "ctrlPersonCardWithFilter.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\ctrlPersonCardWithFilter.cs",
+              "RelativeToolTip": "ctrlPersonCardWithFilter.cs",
+              "ViewState": "AQIAACgAAAAAAAAAAAAewDMAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:38:57.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Delegate.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\AppData\\Local\\Temp\\.vsdbgsrc\\0ff124eb23e46d219f5c1132e0129e27e73dbacc20486ed220357779547eea26\\Delegate.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\0ff124eb23e46d219f5c1132e0129e27e73dbacc20486ed220357779547eea26\\Delegate.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\AppData\\Local\\Temp\\.vsdbgsrc\\0ff124eb23e46d219f5c1132e0129e27e73dbacc20486ed220357779547eea26\\Delegate.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\0ff124eb23e46d219f5c1132e0129e27e73dbacc20486ed220357779547eea26\\Delegate.cs",
+              "ViewState": "AQIAAIsAAAAAAAAAAAAjwJYAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T05:34:02.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ctrlPersonCardWithFilter.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\ctrlPersonCardWithFilter.cs",
+              "RelativeDocumentMoniker": "ctrlPersonCardWithFilter.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\ctrlPersonCardWithFilter.cs [Design]",
+              "RelativeToolTip": "ctrlPersonCardWithFilter.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:35:45.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "clsValidation.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\clsValidation.cs",
+              "RelativeDocumentMoniker": "clsValidation.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\clsValidation.cs",
+              "RelativeToolTip": "clsValidation.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:25:04.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmAddUpdateDoctor.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\frmAddUpdateDoctor.cs",
+              "RelativeDocumentMoniker": "frmAddUpdateDoctor.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\frmAddUpdateDoctor.cs",
+              "RelativeToolTip": "frmAddUpdateDoctor.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAArwBoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:48:16.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "clsDoctor.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\BuisnessLayer\\clsDoctor.cs",
+              "RelativeDocumentMoniker": "..\\BuisnessLayer\\clsDoctor.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\BuisnessLayer\\clsDoctor.cs",
+              "RelativeToolTip": "..\\BuisnessLayer\\clsDoctor.cs",
+              "ViewState": "AQIAAF4AAAAAAAAAAAAUwG4AAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T11:32:41.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmAddUpdatePersons.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\frmAddUpdatePersons.Designer.cs",
+              "RelativeDocumentMoniker": "frmAddUpdatePersons.Designer.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\frmAddUpdatePersons.Designer.cs",
+              "RelativeToolTip": "frmAddUpdatePersons.Designer.cs",
+              "ViewState": "AQIAAMoBAAAAAAAAAAAiwNUBAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:25:32.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "clsGlobal.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\clsGlobal.cs",
+              "RelativeDocumentMoniker": "clsGlobal.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\clsGlobal.cs",
+              "RelativeToolTip": "clsGlobal.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:29:07.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmAddUpdatePersons.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\frmAddUpdatePersons.cs",
+              "RelativeDocumentMoniker": "frmAddUpdatePersons.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\frmAddUpdatePersons.cs",
+              "RelativeToolTip": "frmAddUpdatePersons.cs",
+              "ViewState": "AQIAAFcBAAAAAAAAAAAkwLwAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:21:17.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ctrlPersonCard.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\ctrlPersonCard.cs",
+              "RelativeDocumentMoniker": "ctrlPersonCard.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\ctrlPersonCard.cs",
+              "RelativeToolTip": "ctrlPersonCard.cs",
+              "ViewState": "AQIAAIQAAAAAAAAAAAAzwJAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:15:27.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "util.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\util.cs",
+              "RelativeDocumentMoniker": "util.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\util.cs",
+              "RelativeToolTip": "util.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:23:46.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frmManageDoctors.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\frmManageDoctors.cs",
+              "RelativeDocumentMoniker": "frmManageDoctors.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\frmManageDoctors.cs",
+              "RelativeToolTip": "frmManageDoctors.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAApwHQAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T13:58:17.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ctrlPersonCard.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\ctrlPersonCard.Designer.cs",
+              "RelativeDocumentMoniker": "ctrlPersonCard.Designer.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\ctrlPersonCard.Designer.cs",
+              "RelativeToolTip": "ctrlPersonCard.Designer.cs",
+              "ViewState": "AQIAAC4BAAAAAAAAAAAhwDMBAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:18:07.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "clsCountries.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\BuisnessLayer\\clsCountries.cs",
+              "RelativeDocumentMoniker": "..\\BuisnessLayer\\clsCountries.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\BuisnessLayer\\clsCountries.cs",
+              "RelativeToolTip": "..\\BuisnessLayer\\clsCountries.cs",
+              "ViewState": "AQIAAB8AAAAAAAAAAAAkwAgAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:09:45.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "clsPeople.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\BuisnessLayer\\clsPeople.cs",
+              "RelativeDocumentMoniker": "..\\BuisnessLayer\\clsPeople.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\BuisnessLayer\\clsPeople.cs",
+              "RelativeToolTip": "..\\BuisnessLayer\\clsPeople.cs",
+              "ViewState": "AQIAACsAAAAAAAAAAAAuwF4AAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T11:33:28.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "clsCountriesDataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\DataAccessLayer\\clsCountriesDataAccess.cs",
+              "RelativeDocumentMoniker": "..\\DataAccessLayer\\clsCountriesDataAccess.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\DataAccessLayer\\clsCountriesDataAccess.cs",
+              "RelativeToolTip": "..\\DataAccessLayer\\clsCountriesDataAccess.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:09:52.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "clsPeopleData.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\DataAccessLayer\\clsPeopleData.cs",
+              "RelativeDocumentMoniker": "..\\DataAccessLayer\\clsPeopleData.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\DataAccessLayer\\clsPeopleData.cs",
+              "RelativeToolTip": "..\\DataAccessLayer\\clsPeopleData.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAYwAkAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T11:34:59.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "frmManageDoctors.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\frmManageDoctors.cs",
+              "RelativeDocumentMoniker": "frmManageDoctors.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\frmManageDoctors.cs [Design]",
+              "RelativeToolTip": "frmManageDoctors.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T13:51:25.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "clsDoctorData.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\DataAccessLayer\\clsDoctorData.cs",
+              "RelativeDocumentMoniker": "..\\DataAccessLayer\\clsDoctorData.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\DataAccessLayer\\clsDoctorData.cs",
+              "RelativeToolTip": "..\\DataAccessLayer\\clsDoctorData.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAiwB0AAABKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T11:32:03.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "clsDataAccessSetting.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\DataAccessLayer\\clsDataAccessSetting.cs",
+              "RelativeDocumentMoniker": "..\\DataAccessLayer\\clsDataAccessSetting.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\DataAccessLayer\\clsDataAccessSetting.cs",
+              "RelativeToolTip": "..\\DataAccessLayer\\clsDataAccessSetting.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAiwA8AAABOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T11:34:21.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "NameNode.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\AppData\\Local\\Temp\\.vsdbgsrc\\65bd1bd31fd9f24f68c71095e72124e363104503b5c83e9599252f471973f92e\\NameNode.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\65bd1bd31fd9f24f68c71095e72124e363104503b5c83e9599252f471973f92e\\NameNode.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\AppData\\Local\\Temp\\.vsdbgsrc\\65bd1bd31fd9f24f68c71095e72124e363104503b5c83e9599252f471973f92e\\NameNode.cs [Read Only]",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\65bd1bd31fd9f24f68c71095e72124e363104503b5c83e9599252f471973f92e\\NameNode.cs [Read Only]",
+              "ViewState": "AQIAAC0AAAAAAAAAAADgvzcAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T12:00:28.973Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Main.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\Main.cs",
+              "RelativeDocumentMoniker": "Main.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\Main.cs",
+              "RelativeToolTip": "Main.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAIwC4AAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T13:38:54.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Main.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\Main.cs",
+              "RelativeDocumentMoniker": "Main.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\Clinice Managment System\\Main.cs [Design]",
+              "RelativeToolTip": "Main.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T08:46:30.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "clsUsers.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\BuisnessLayer\\clsUsers.cs",
+              "RelativeDocumentMoniker": "..\\BuisnessLayer\\clsUsers.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\BuisnessLayer\\clsUsers.cs",
+              "RelativeToolTip": "..\\BuisnessLayer\\clsUsers.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAIwDwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T11:33:48.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "clsMedicalRecordData.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\DataAccessLayer\\clsMedicalRecordData.cs",
+              "RelativeDocumentMoniker": "..\\DataAccessLayer\\clsMedicalRecordData.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\DataAccessLayer\\clsMedicalRecordData.cs",
+              "RelativeToolTip": "..\\DataAccessLayer\\clsMedicalRecordData.cs",
+              "ViewState": "AQIAAB0BAAAAAAAAAAAAACcBAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T11:34:32.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "clsPatientData.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\DataAccessLayer\\clsPatientData.cs",
+              "RelativeDocumentMoniker": "..\\DataAccessLayer\\clsPatientData.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\DataAccessLayer\\clsPatientData.cs",
+              "RelativeToolTip": "..\\DataAccessLayer\\clsPatientData.cs",
+              "ViewState": "AQIAAPEAAAAAAAAAAAAgwAEBAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T11:34:42.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "clsPaymentData.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\DataAccessLayer\\clsPaymentData.cs",
+              "RelativeDocumentMoniker": "..\\DataAccessLayer\\clsPaymentData.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\DataAccessLayer\\clsPaymentData.cs",
+              "RelativeToolTip": "..\\DataAccessLayer\\clsPaymentData.cs",
+              "ViewState": "AQIAAA8BAAAAAAAAAAAwwBYBAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T11:34:51.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "clsUsersData.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\DataAccessLayer\\clsUsersData.cs",
+              "RelativeDocumentMoniker": "..\\DataAccessLayer\\clsUsersData.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\DataAccessLayer\\clsUsersData.cs",
+              "RelativeToolTip": "..\\DataAccessLayer\\clsUsersData.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAUwBYBAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T11:35:21.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "clsPrescriptionsData.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\DataAccessLayer\\clsPrescriptionsData.cs",
+              "RelativeDocumentMoniker": "..\\DataAccessLayer\\clsPrescriptionsData.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\DataAccessLayer\\clsPrescriptionsData.cs",
+              "RelativeToolTip": "..\\DataAccessLayer\\clsPrescriptionsData.cs",
+              "ViewState": "AQIAAFwBAAAAAAAAAAAYwHMBAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T11:35:10.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "clsErrorEventLog.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\DataAccessLayer\\clsErrorEventLog.cs",
+              "RelativeDocumentMoniker": "..\\DataAccessLayer\\clsErrorEventLog.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\DataAccessLayer\\clsErrorEventLog.cs",
+              "RelativeToolTip": "..\\DataAccessLayer\\clsErrorEventLog.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T11:34:31.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "clsAppointmentStatusData.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\DataAccessLayer\\clsAppointmentStatusData.cs",
+              "RelativeDocumentMoniker": "..\\DataAccessLayer\\clsAppointmentStatusData.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\DataAccessLayer\\clsAppointmentStatusData.cs",
+              "RelativeToolTip": "..\\DataAccessLayer\\clsAppointmentStatusData.cs",
+              "ViewState": "AQIAAOUAAAAAAAAAAAAgwPUAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T11:34:10.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "clsAppointmentData.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\DataAccessLayer\\clsAppointmentData.cs",
+              "RelativeDocumentMoniker": "..\\DataAccessLayer\\clsAppointmentData.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\DataAccessLayer\\clsAppointmentData.cs",
+              "RelativeToolTip": "..\\DataAccessLayer\\clsAppointmentData.cs",
+              "ViewState": "AQIAACoBAAAAAAAAAAAAADEBAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T11:33:57.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "clsPrescriptions.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\BuisnessLayer\\clsPrescriptions.cs",
+              "RelativeDocumentMoniker": "..\\BuisnessLayer\\clsPrescriptions.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\BuisnessLayer\\clsPrescriptions.cs",
+              "RelativeToolTip": "..\\BuisnessLayer\\clsPrescriptions.cs",
+              "ViewState": "AQIAAJkAAAAAAAAAAAAAAKAAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T11:33:37.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "clsPayment.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\BuisnessLayer\\clsPayment.cs",
+              "RelativeDocumentMoniker": "..\\BuisnessLayer\\clsPayment.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\BuisnessLayer\\clsPayment.cs",
+              "RelativeToolTip": "..\\BuisnessLayer\\clsPayment.cs",
+              "ViewState": "AQIAAHgAAAAAAAAAAAAuwIgAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T11:33:19.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "clsPatient.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\BuisnessLayer\\clsPatient.cs",
+              "RelativeDocumentMoniker": "..\\BuisnessLayer\\clsPatient.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\BuisnessLayer\\clsPatient.cs",
+              "RelativeToolTip": "..\\BuisnessLayer\\clsPatient.cs",
+              "ViewState": "AQIAAG4AAAAAAAAAAAAcwHYAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T11:33:11.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "clsMedicalRecord.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\BuisnessLayer\\clsMedicalRecord.cs",
+              "RelativeDocumentMoniker": "..\\BuisnessLayer\\clsMedicalRecord.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\BuisnessLayer\\clsMedicalRecord.cs",
+              "RelativeToolTip": "..\\BuisnessLayer\\clsMedicalRecord.cs",
+              "ViewState": "AQIAAHQAAAAAAAAAAAAuwIEAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T11:33:01.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "clsAppointmentStatus.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\BuisnessLayer\\clsAppointmentStatus.cs",
+              "RelativeDocumentMoniker": "..\\BuisnessLayer\\clsAppointmentStatus.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\BuisnessLayer\\clsAppointmentStatus.cs",
+              "RelativeToolTip": "..\\BuisnessLayer\\clsAppointmentStatus.cs",
+              "ViewState": "AQIAAFcAAAAAAAAAAAAuwHMAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T11:32:51.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "clsAppointment.cs",
+              "DocumentMoniker": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\BuisnessLayer\\clsAppointment.cs",
+              "RelativeDocumentMoniker": "..\\BuisnessLayer\\clsAppointment.cs",
+              "ToolTip": "C:\\Users\\TOPTECH\\source\\C#\\Clinic_Project\\BuisnessLayer\\clsAppointment.cs",
+              "RelativeToolTip": "..\\BuisnessLayer\\clsAppointment.cs",
+              "ViewState": "AQIAAJsAAAAAAAAAAAAgwKIAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T11:31:59.015Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

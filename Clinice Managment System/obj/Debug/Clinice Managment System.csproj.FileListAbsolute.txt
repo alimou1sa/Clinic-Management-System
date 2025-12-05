@@ -1,0 +1,70 @@
+C:\Users\TOPTECH\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice Managment System.csproj.AssemblyReference.cache
+C:\Users\TOPTECH\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.Properties.Resources.resources
+C:\Users\TOPTECH\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice Managment System.csproj.GenerateResource.cache
+C:\Users\TOPTECH\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice Managment System.csproj.CoreCompileInputs.cache
+C:\Users\TOPTECH\source\C#\Clinic_Project\Clinice Managment System\bin\Debug\Clinice Managment System.exe.config
+C:\Users\TOPTECH\source\C#\Clinic_Project\Clinice Managment System\bin\Debug\Clinice Managment System.exe
+C:\Users\TOPTECH\source\C#\Clinic_Project\Clinice Managment System\bin\Debug\Clinice Managment System.pdb
+C:\Users\TOPTECH\source\C#\Clinic_Project\Clinice Managment System\bin\Debug\BuisnessLayer.dll
+C:\Users\TOPTECH\source\C#\Clinic_Project\Clinice Managment System\bin\Debug\BuisnessLayer.pdb
+C:\Users\TOPTECH\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice .1C32E2D7.Up2Date
+C:\Users\TOPTECH\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice Managment System.exe
+C:\Users\TOPTECH\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice Managment System.pdb
+C:\Users\TOPTECH\source\C#\Clinic_Project\Clinice Managment System\bin\Debug\DataAccessLayer.dll
+C:\Users\TOPTECH\source\C#\Clinic_Project\Clinice Managment System\bin\Debug\DataAccessLayer.pdb
+C:\Users\TOPTECH\source\C#\Clinic_Project\Clinice Managment System\bin\Debug\Guna.UI2.dll
+C:\Users\TOPTECH\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.Main.resources
+C:\Users\TOPTECH\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.frmManageDoctors.resources
+C:\Users\TOPTECH\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Library_Manegment_System.ctrlPersonCard.resources
+C:\Users\TOPTECH\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.frmAddUpdateDoctor.resources
+C:\Users\TOPTECH\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Library_Manegment_System.frmAddUpdatePersons.resources
+C:\Users\TOPTECH\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.ctrlPersonCardWithFilter.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\bin\Debug\Clinice Managment System.exe.config
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\bin\Debug\Clinice Managment System.exe
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\bin\Debug\Clinice Managment System.pdb
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\bin\Debug\BuisnessLayer.dll
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\bin\Debug\DataAccessLayer.dll
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\bin\Debug\BuisnessLayer.pdb
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\bin\Debug\DataAccessLayer.pdb
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice Managment System.csproj.AssemblyReference.cache
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Library_Manegment_System.ctrlPersonCard.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.ctrlPersonCardWithFilter.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.frmAddUpdateDoctor.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Library_Manegment_System.frmAddUpdatePersons.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.Main.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.frmManageDoctors.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.Properties.Resources.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice Managment System.csproj.GenerateResource.cache
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice Managment System.csproj.CoreCompileInputs.cache
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice .1C32E2D7.Up2Date
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice Managment System.exe
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice Managment System.pdb
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.ctrlDoctorCard.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.frmDoctorDetails.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.frmManageUsers.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.frmAddUpdateUser.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.ctrlUserCard.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.frmUserDetails.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.frmManagePatients.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.frmAddUpdatePatient.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.ctrlPatientCard.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.frmPatientDetails.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.frmManagePayments.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.frmAddUpdatePayments.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.frmManageMedicalRecords.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.ctrlPayementInfo.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.frmPaymentDetails.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.ctrlMedicalRecordsInfo.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.frmAddUpdateMedicalRecords.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.frmMedicalRecordDetails.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.frmAddUpdateAppointment.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.frmManageAppointments.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.ctrlDoctorCardWithFilter.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.ctrlPatentCardWithFilter.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.ctrlAppointmentInfo.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.frmAppointmentDetails.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.frmLogin.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.frmChangePassword.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.frmAddUpdatePrescription.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.frmHome.resources
+C:\Users\TOPTECH\Desktop\source\C#\Clinic_Project\Clinice Managment System\obj\Debug\Clinice_Managment_System.frmManagePrescriptions.resources
